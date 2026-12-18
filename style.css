@@ -243,3 +243,16 @@ dt{font-weight:700;color:var(--accent)}
 .reel-text{position:absolute;left:0;right:0;bottom:clamp(24px,5vh,56px);z-index:1;display:flex;flex-wrap:wrap;gap:18px 32px;align-items:center;justify-content:space-between}
 .reel-text .label{color:#faf8f3;font-weight:700;font-size:clamp(18px,1.6vw,24px);margin:0}
 @media (prefers-reduced-motion:reduce){.reel iframe{display:none}}
+
+/* Klub Klid – varianta Džungle */
+.klid main{--g:#b4da9b;background:#0b100e;color:#eef3ec}
+.klid .hero{position:relative;height:78vh;min-height:520px;background:url(img/klid/023.jpg) center 30%/cover;display:grid;place-items:center}
+.klid .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(#0b100e55,#0b100ecc 85%,#0b100e)}
+.klid .hero>*{position:relative;z-index:1;text-align:center}
+.klid .ring{width:min(46vw,300px);aspect-ratio:1;background:url(img/klid/030.jpg) center/104%;filter:invert(1);mix-blend-mode:screen;border-radius:50%;margin:auto}
+.klid .tag{font:700 20px Barlow;letter-spacing:.3em;text-transform:uppercase;color:var(--g);margin-top:18px}
+.klid .row{display:grid;grid-template-columns:1.1fr 1fr;gap:60px;padding:70px 0}
+.klid main h2{font:700 44px/1 "Barlow Condensed";text-transform:uppercase;color:var(--g);margin:0 0 18px}
+.klid .hrs{display:grid;grid-template-columns:90px 1fr;gap:8px 16px;font-size:20px;margin:0}.klid .hrs dt{color:var(--g);font-weight:700}.klid .hrs dd{margin:0}
+.klid .pics{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding-bottom:70px}.klid .pics img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px}
+.klid .btn{background:var(--g);color:#0b100e;padding:14px 22px;text-decoration:none;font-weight:700;border-radius:40px;display:inline-block;margin-top:18px}.klid .ghost{color:var(--g);margin-left:14px}
