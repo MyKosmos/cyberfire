@@ -21,7 +21,7 @@
 <style>
 .kf{--g:#b7e39c;background:#050505;color:#fff;font-family:Archivo,system-ui,sans-serif;position:relative}
 .kf:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-.kf-hero{position:relative;height:min(86vh,880px);min-height:520px;margin:14px 14px 0;border-radius:28px;overflow:hidden;clip-path:inset(0 round 28px);box-shadow:0 0 0 1px #ffffff14}.klid .kf .kf-bg{position:fixed;inset:0;background:url(../img/klid/023.jpg) center 4%/cover;z-index:-1}.klid .kf .kf-hero{z-index:0}
+.kf-hero{position:relative;height:min(86vh,880px);min-height:520px;margin:14px 14px 0;border-radius:28px;overflow:hidden;clip-path:inset(0 round 28px);box-shadow:0 0 0 1px #ffffff14}.klid .kf .kf-bg{position:fixed;inset:0;transform-origin:50% 25%;will-change:transform;background:url(../img/klid/023.jpg) center 4%/cover;z-index:-1}.klid .kf .kf-hero{z-index:0}
 .kf-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(#0006,#0000 40%,#050505)}
 .klid .kf .kf-hero h1{position:absolute;left:0;right:0;bottom:clamp(80px,12vh,110px);text-align:center;margin:0;font:900 clamp(110px,23vw,300px)/.8 Archivo,sans-serif;letter-spacing:-.02em;color:#fff;mix-blend-mode:difference}
 .kf-meta{position:absolute;left:clamp(16px,3vw,40px);right:clamp(16px,3vw,40px);bottom:28px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
@@ -67,5 +67,6 @@
 <div id="kontakt"><h2>Kontakt</h2><p style="margin:0">28. října 1810/86<br>702 00 Ostrava<br><a href="tel:+420736216661">736&nbsp;216&nbsp;661</a><br><a href="mailto:kika@fabric.cz">kika@fabric.cz</a></p></div>
 </section>
 </main>
+<script>(()=>{const bg=document.querySelector('.kf-bg'),h=document.querySelector('.kf-hero');if(!bg||!h||matchMedia('(prefers-reduced-motion: reduce)').matches)return;let q=0;const f=()=>{q=0;const p=Math.min(Math.max(scrollY/h.offsetHeight,0),1);bg.style.transform='scale('+(1+.15*p)+')';bg.style.filter='brightness('+(1-.35*p)+')'};addEventListener('scroll',()=>{if(!q)q=requestAnimationFrame(f)},{passive:true});f()})()</script>
 <footer><div class="wrap foot"><a class="brand" href="../index.html"><img class="logo" src="../img/logo/cyberfire-logo-radek-bile.svg" alt="CyberFire" width="1119" height="272"></a><a href="#nahoru">Zpět nahoru ↑</a></div></footer>
 </body></html>
