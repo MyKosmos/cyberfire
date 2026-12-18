@@ -21,7 +21,7 @@
 <style>
 .kf{--g:#b7e39c;background:#050505;color:#fff;font-family:Archivo,system-ui,sans-serif;position:relative}
 .kf:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-.kf-hero{position:relative;height:min(88vh,900px);min-height:540px;overflow:hidden;clip-path:inset(0)}.klid .kf .kf-bg{position:fixed;inset:0;background:url(../img/klid/023.jpg) center 35%/cover;z-index:-1}.klid .kf .kf-hero{z-index:0}
+.kf-hero{position:relative;height:min(86vh,880px);min-height:520px;margin:14px 14px 0;border-radius:28px;overflow:hidden;clip-path:inset(0 round 28px);box-shadow:0 0 0 1px #ffffff14}.klid .kf .kf-bg{position:fixed;inset:0;background:url(../img/klid/023.jpg) center 22%/cover;z-index:-1}.klid .kf .kf-hero{z-index:0}
 .kf-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(#0006,#0000 40%,#050505)}
 .klid .kf .kf-hero h1{position:absolute;left:0;right:0;bottom:clamp(80px,12vh,110px);text-align:center;margin:0;font:900 clamp(110px,23vw,300px)/.8 Archivo,sans-serif;letter-spacing:-.02em;color:#fff;mix-blend-mode:difference}
 .kf-meta{position:absolute;left:clamp(16px,3vw,40px);right:clamp(16px,3vw,40px);bottom:28px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
@@ -33,15 +33,15 @@
 .kf-film img:nth-child(even){margin-top:30px}
 @supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){.kf-film img{animation:kf-slide linear both;animation-timeline:view();}@keyframes kf-slide{from{transform:translateX(12%)}to{transform:translateX(-12%)}}
 .kf-g{animation:kf-in linear both;animation-timeline:view();animation-range:entry 0% cover 30%}@keyframes kf-in{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}}}
-.kf-games{display:grid;grid-template-columns:repeat(3,1fr);margin-top:40px}
-.kf-g{position:relative;height:clamp(380px,44vw,560px);background:#111 center/cover;display:flex;align-items:flex-end;padding:34px;overflow:hidden}
+.kf-games{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:40px 14px 0}
+.kf-g{position:relative;border-radius:24px;height:clamp(380px,44vw,560px);background:#111 center/cover;display:flex;align-items:flex-end;padding:34px;overflow:hidden}
 .kf-g:before{content:"";position:absolute;inset:0;background:linear-gradient(#0000 30%,#000d)}
 .kf-g>*{position:relative}
 .klid .kf .kf-g h2{letter-spacing:0!important;font:900 clamp(40px,5vw,64px)/1 Archivo,sans-serif;text-transform:uppercase;margin:0;color:#fff}
 .kf-g p{margin:4px 0 0}
 .kf-g svg{position:absolute;top:34px;left:34px;width:90px;fill:none;stroke:#fff;stroke-width:2.5;stroke-linecap:round}
 .kf-new{position:absolute;top:34px;right:34px;background:var(--g);color:#000;font-weight:900;font-size:13px;letter-spacing:.15em;padding:7px 14px;border-radius:99px;text-transform:uppercase}
-.kf-wide{position:relative;height:clamp(420px,55vw,680px);background:url(../img/klid/038.jpg) center 40%/cover;display:grid;place-items:center}
+.kf-wide{position:relative;margin:14px;border-radius:28px;overflow:hidden;height:clamp(420px,55vw,680px);background:url(../img/klid/038.jpg) center 40%/cover;display:grid;place-items:center}
 @media (min-width:900px){.kf-wide{background-attachment:fixed}}
 .kf-wide:before{content:"";position:absolute;inset:0;background:#0008}
 .klid .kf .kf-wide h2{letter-spacing:0!important;position:relative;font:900 clamp(56px,10vw,120px)/1 Archivo,sans-serif;text-transform:uppercase;margin:0;color:transparent;-webkit-text-stroke:3px #fff;text-align:center}
@@ -51,7 +51,7 @@
 .kf-badge{flex:none;width:180px;aspect-ratio:1;background:url(../img/klid/032.jpg) center/100%;border-radius:50%}
 .kf dl{display:grid;grid-template-columns:70px 1fr;margin:0;gap:2px}.kf dt{font-weight:700}.kf dd{margin:0}
 .kf a{color:inherit}
-@media (max-width:800px){.klid .kf .kf-hero h1{bottom:200px}.kf-games{grid-template-columns:1fr}.kf-info{grid-template-columns:1fr;gap:36px}.kf-about{flex-direction:column;align-items:flex-start}.kf-meta{flex-direction:column;align-items:flex-start}}
+@media (max-width:800px){.klid .kf .kf-hero{margin:8px 8px 0;border-radius:20px;clip-path:inset(0 round 20px);height:min(82svh,760px)}.klid .kf .kf-hero h1{bottom:250px}.klid .kf .kf-bg{background-position:center 0}.kf-games{gap:10px;margin:30px 8px 0}.klid .kf .kf-g{border-radius:18px}.klid .kf .kf-wide{margin:10px 8px;border-radius:20px}.kf-games{grid-template-columns:1fr}.kf-info{grid-template-columns:1fr;gap:36px}.kf-about{flex-direction:column;align-items:flex-start}.kf-meta{flex-direction:column;align-items:flex-start}}
 </style>
 <section class="kf-hero"><div class="kf-bg" aria-hidden="true"></div><h1>KL!D</h1><div class="kf-meta"><span>Pohodový bar · 28. října 1810/86, Ostrava · #klidemklidem</span><div class="kf-btns"><a class="kf-b" href="https://www.facebook.com/klidklub/events/">Akce ↗</a><a class="kf-b" href="https://www.facebook.com/klidklub"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.2h2.8V22z"/></svg>Facebook</a><a class="kf-b" href="https://www.instagram.com/klub.klid/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>Instagram</a></div></div></section>
 <div class="kf-film" aria-label="Fotky z Klubu Klid"><img src="../img/klid/024.jpg" alt="Malba KL!D a drinky" loading="lazy"><img src="../img/klid/011.jpg" alt="Pivo Ogar" loading="lazy"><img src="../img/klid/144.jpg" alt="Večer v Klidu" loading="lazy"><img src="../img/klid/044.jpg" alt="Drink" loading="lazy"><img src="../img/klid/057.jpg" alt="Pes u stolu pod malbou" loading="lazy"><img src="../img/klid/059.jpg" alt="Hosté u stolu" loading="lazy"><img src="../img/klid/001.jpg" alt="Parta v klubu" loading="lazy"></div>
