@@ -6,7 +6,7 @@
   <title>Klub Klid | Pohodový bar v Ostravě</title>
   <meta name="description" content="Klub Klid na ulici 28. října v Ostravě. Otevírací doba, kontakt a odkaz na klubové akce.">
   <link rel="stylesheet" href="../style.css?v=4">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,600;0,700;0,800;1,900&amp;family=Barlow+Condensed:wght@700&amp;display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;700;900&amp;family=Barlow:ital,wght@0,400;0,600;0,700;0,800;1,900&amp;family=Barlow+Condensed:wght@700&amp;display=swap">
   <script defer src="../script.js"></script>
 </head>
 <body class="klid" id="nahoru">
@@ -17,31 +17,54 @@
   <nav id="nav" aria-label="Hlavní navigace"><a href="../design/index.html">Design</a><a href="../fireshow/index.html">Fireshow</a><a href="../klid/index.html" aria-current="page">Klub Klid</a><a href="../dekosvar/index.html">Dekosvar</a></nav>
   <a class="contact-link" href="#kontakt">Kontakt<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
 </div></header>
-<main id="obsah">
-<section class="kl-hero">
- <div class="wrap kl-hero-in">
-  <h1 class="ring" aria-label="Klub Klid"></h1>
-  <p class="tag">Pohodový bar · Ostrava · od 2002</p>
-  <p class="kl-lead">Pivo, káva, fotbálek, šipky a nově i kulečník. Na 28. října v centru Ostravy.</p>
-  <div class="kl-social"><a class="soc" href="https://www.facebook.com/klidklub" aria-label="Facebook Klubu Klid"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.2h2.8V22z"/></svg><span>Facebook</span></a><a class="soc" href="https://www.instagram.com/klub.klid/" aria-label="Instagram Klubu Klid"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a><a class="btn" href="https://www.facebook.com/klidklub/events/">Akce v Klidu</a></div>
- </div>
+<main id="obsah" class="kf">
+<style>
+.kf{--g:#b7e39c;background:#050505;color:#fff;font-family:Archivo,system-ui,sans-serif;position:relative}
+.kf:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.kf-hero{position:relative;height:min(88vh,900px);min-height:540px;background:url(../img/klid/023.jpg) center 35%/cover;overflow:hidden}
+.kf-hero:before{content:"";position:absolute;inset:0;background:linear-gradient(#0006,#0000 40%,#050505)}
+.klid .kf .kf-hero h1{position:absolute;left:0;right:0;bottom:clamp(80px,12vh,110px);text-align:center;margin:0;font:900 clamp(110px,23vw,300px)/.8 Archivo,sans-serif;letter-spacing:-.02em;color:#fff;mix-blend-mode:difference}
+.kf-meta{position:absolute;left:clamp(16px,3vw,40px);right:clamp(16px,3vw,40px);bottom:28px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.kf-b{display:inline-flex;gap:8px;align-items:center;border:1.5px solid #fff;border-radius:99px;padding:10px 18px;font-weight:700;color:#fff;text-decoration:none;background:#0005;backdrop-filter:blur(6px)}
+.kf-b:hover{background:#fff;color:#000}
+.kf-btns{display:flex;gap:8px;flex-wrap:wrap}
+.kf-film{display:flex;gap:14px;padding:70px 0 50px;margin:0 -60px;transform:rotate(-3deg);overflow:hidden}
+.kf-film img{flex:0 0 clamp(200px,24vw,320px);height:clamp(260px,30vw,400px);object-fit:cover;border-radius:6px}
+.kf-film img:nth-child(even){margin-top:30px}
+@supports (animation-timeline:view()){@media (prefers-reduced-motion:no-preference){.kf-film img{animation:kf-slide linear both;animation-timeline:view();}@keyframes kf-slide{from{transform:translateX(12%)}to{transform:translateX(-12%)}}
+.kf-g{animation:kf-in linear both;animation-timeline:view();animation-range:entry 0% cover 30%}@keyframes kf-in{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}}}
+.kf-games{display:grid;grid-template-columns:repeat(3,1fr);margin-top:40px}
+.kf-g{position:relative;height:clamp(380px,44vw,560px);background:#111 center/cover;display:flex;align-items:flex-end;padding:34px;overflow:hidden}
+.kf-g:before{content:"";position:absolute;inset:0;background:linear-gradient(#0000 30%,#000d)}
+.kf-g>*{position:relative}
+.klid .kf .kf-g h2{letter-spacing:0!important;font:900 clamp(40px,5vw,64px)/1 Archivo,sans-serif;text-transform:uppercase;margin:0;color:#fff}
+.kf-g p{margin:4px 0 0}
+.kf-g svg{position:absolute;top:34px;left:34px;width:90px;fill:none;stroke:#fff;stroke-width:2.5;stroke-linecap:round}
+.kf-new{position:absolute;top:34px;right:34px;background:var(--g);color:#000;font-weight:900;font-size:13px;letter-spacing:.15em;padding:7px 14px;border-radius:99px;text-transform:uppercase}
+.kf-wide{position:relative;height:clamp(420px,55vw,680px);background:url(../img/klid/038.jpg) center 40%/cover;display:grid;place-items:center}
+@media (min-width:900px){.kf-wide{background-attachment:fixed}}
+.kf-wide:before{content:"";position:absolute;inset:0;background:#0008}
+.klid .kf .kf-wide h2{letter-spacing:0!important;position:relative;font:900 clamp(56px,10vw,120px)/1 Archivo,sans-serif;text-transform:uppercase;margin:0;color:transparent;-webkit-text-stroke:3px #fff;text-align:center}
+.kf-info{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:50px;padding:80px clamp(16px,3vw,40px);max-width:1400px;margin:auto}
+.klid .kf .kf-info h2{font:900 14px Archivo,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--g);margin:0 0 12px}
+.kf-about{display:flex;gap:30px;align-items:center}
+.kf-badge{flex:none;width:180px;aspect-ratio:1;background:url(../img/klid/032.jpg) center/100%;border-radius:50%}
+.kf dl{display:grid;grid-template-columns:70px 1fr;margin:0;gap:2px}.kf dt{font-weight:700}.kf dd{margin:0}
+.kf a{color:inherit}
+@media (max-width:800px){.klid .kf .kf-hero h1{bottom:200px}.kf-games{grid-template-columns:1fr}.kf-info{grid-template-columns:1fr;gap:36px}.kf-about{flex-direction:column;align-items:flex-start}.kf-meta{flex-direction:column;align-items:flex-start}}
+</style>
+<section class="kf-hero"><h1>KL!D</h1><div class="kf-meta"><span>Pohodový bar · 28. října 1810/86, Ostrava</span><div class="kf-btns"><a class="kf-b" href="https://www.facebook.com/klidklub/events/">Akce ↗</a><a class="kf-b" href="https://www.facebook.com/klidklub"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.2h2.8V22z"/></svg>Facebook</a><a class="kf-b" href="https://www.instagram.com/klub.klid/"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>Instagram</a></div></div></section>
+<div class="kf-film" aria-label="Fotky z Klubu Klid"><img src="../img/klid/024.jpg" alt="Malba KL!D a drinky" loading="lazy"><img src="../img/klid/011.jpg" alt="Pivo Ogar" loading="lazy"><img src="../img/klid/144.jpg" alt="Večer v Klidu" loading="lazy"><img src="../img/klid/044.jpg" alt="Drink" loading="lazy"><img src="../img/klid/057.jpg" alt="Pes u stolu pod malbou" loading="lazy"><img src="../img/klid/059.jpg" alt="Hosté u stolu" loading="lazy"><img src="../img/klid/001.jpg" alt="Parta v klubu" loading="lazy"></div>
+<section class="kf-games">
+<article class="kf-g"><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="14" width="52" height="36" rx="3"/><path d="M32 14v36M18 20v24M46 20v24"/><circle cx="32" cy="32" r="3"/></svg><div><h2>Fotbálek</h2><p>Rosengard</p></div></article>
+<article class="kf-g" style="background-image:url(../img/klid/081.jpg)"><div><h2>Šipky</h2></div></article>
+<article class="kf-g" style="background:#1f4d2a"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="22" cy="40" r="5"/><circle cx="32" cy="40" r="5"/><circle cx="42" cy="40" r="5"/><circle cx="27" cy="31" r="5"/><circle cx="37" cy="31" r="5"/><circle cx="32" cy="22" r="5"/><path d="M8 58L26 48"/></svg><span class="kf-new">Nově</span><div><h2>Kulečník</h2></div></article>
 </section>
-<section class="wrap kl-fun">
- <h2>Zábava v Klidu</h2>
- <div class="kl-cards">
-  <article class="kl-card"><svg viewBox="0 0 64 64" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="6" y="14" width="52" height="36" rx="4"/><path d="M32 14v36M6 26h6v12H6M58 26h-6v12h6"/><circle cx="32" cy="32" r="6"/><path d="M18 8v48M46 8v48"/><circle cx="18" cy="22" r="2.5" fill="currentColor"/><circle cx="18" cy="42" r="2.5" fill="currentColor"/><circle cx="46" cy="22" r="2.5" fill="currentColor"/><circle cx="46" cy="42" r="2.5" fill="currentColor"/></svg><h3>Fotbálek</h3><p>Stůl Rosengard. Vyzvi kámoše na zápas.</p></article>
-  <article class="kl-card photo" style="background-image:url(../img/klid/081.jpg)"><div><svg viewBox="0 0 64 64" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="30" cy="34" r="24"/><circle cx="30" cy="34" r="15"/><circle cx="30" cy="34" r="6"/><path d="M30 34 56 8M50 6l6 2 2 6"/></svg><h3>Šipky</h3><p>Terč na zdi a večer s partou. Kdo dá víc?</p></div></article>
-  <article class="kl-card new"><svg viewBox="0 0 64 64" width="56" height="56" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="22" cy="40" r="8"/><circle cx="38" cy="40" r="8"/><circle cx="30" cy="26" r="8"/><path d="M4 60 58 6"/><text x="30" y="30" font-size="9" text-anchor="middle" fill="currentColor" stroke="none" font-family="Arial" font-weight="700">8</text></svg><span class="badge">Nově</span><h3>Kulečník</h3><p>Nový kulečníkový stůl. Přijď si zahrát partičku.</p></article>
- </div>
-</section>
-<section class="wrap kl-interior">
- <div class="kl-int-text"><h2>Stylový interiér</h2><p>Džunglová malba, cihlové zdi, kožené sedačky a kolo na zdi. Uvnitř pohoda, v létě zahrádka pod malbou KL!D.</p></div>
- <div class="kl-gal"><img src="../img/klid/038.jpg" alt="Interiér s koženými sedačkami" loading="lazy"><img src="../img/klid/024.jpg" alt="Malba KL!D a drinky" loading="lazy"><img src="../img/klid/144.jpg" alt="Večer v Klidu" loading="lazy"><img src="../img/klid/035.jpg" alt="Zahrádka" loading="lazy"><img src="../img/klid/059.jpg" alt="Hosté u baru" loading="lazy"></div>
-</section>
-<section class="wrap kl-info">
- <div class="kl-box"><h2>Otevřeno</h2><dl class="hrs"><dt>Po–Út</dt><dd>14:00–23:00</dd><dt>St–Čt</dt><dd>14:00–24:00</dd><dt>Pá</dt><dd>14:00–4:00</dd><dt>So</dt><dd>17:00–2:00</dd><dt>Ne</dt><dd>17:00–24:00</dd></dl></div>
- <div class="kl-box"><h2>Na baru</h2><p>Čepujeme Plzeň, Radegast a pivní speciály. Značkový alkohol, nealko a skvělá italská káva.</p><div class="kl-drinks"><img src="../img/klid/011.jpg" alt="Pivo Ogar" loading="lazy"><img src="../img/klid/067.jpg" alt="Pivo na zahrádce" loading="lazy"><img src="../img/klid/044.jpg" alt="Drink" loading="lazy"></div></div>
- <div class="kl-box" id="kontakt"><h2>Kontakt</h2><p>28. října 1810/86<br>702 00 Ostrava</p><p><a href="tel:+420736216661">736&nbsp;216&nbsp;661</a><br><a href="mailto:kika@fabric.cz">kika@fabric.cz</a></p><div class="kl-social"><a class="soc" href="https://www.facebook.com/klidklub" aria-label="Facebook"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H7.3v3.2h2.8V22z"/></svg></a><a class="soc" href="https://www.instagram.com/klub.klid/" aria-label="Instagram"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a></div></div>
+<section class="kf-wide" role="img" aria-label="Interiér Klubu Klid"><h2>Stylový<br>interiér</h2></section>
+<section class="kf-info">
+<div class="kf-about"><div class="kf-badge" role="img" aria-label="Logo Klub Klid, since 2002, Ostrava City"></div><p style="margin:0">Čepujeme Plzeň, Radegast a pivní speciály. Nabízíme výběr značkového alkoholu i nealko nápojů a také skvělou italskou kávu. V letním období posezení venku, o víkendu hudební program s DJs.</p></div>
+<div><h2>Otevřeno</h2><dl><dt>Po–Út</dt><dd>14–23</dd><dt>St–Čt</dt><dd>14–24</dd><dt>Pá</dt><dd>14–04</dd><dt>So</dt><dd>17–02</dd><dt>Ne</dt><dd>17–24</dd></dl></div>
+<div id="kontakt"><h2>Kontakt</h2><p style="margin:0">28. října 1810/86<br>702 00 Ostrava<br><a href="tel:+420736216661">736&nbsp;216&nbsp;661</a><br><a href="mailto:kika@fabric.cz">kika@fabric.cz</a></p></div>
 </section>
 </main>
 <footer><div class="wrap foot"><a class="brand" href="../index.html"><img class="logo" src="../img/logo/cyberfire-logo-radek-bile.svg" alt="CyberFire" width="1119" height="272"></a><a href="#nahoru">Zpět nahoru ↑</a></div></footer>
