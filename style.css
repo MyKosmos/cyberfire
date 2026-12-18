@@ -230,3 +230,16 @@ dt{font-weight:700;color:var(--accent)}
  .links a,.people a,dd{max-width:100%;overflow-wrap:anywhere}
 
 }
+
+/* logo SVG */
+.brand .logo{position:static;display:block;height:44px;width:auto;max-width:none}
+.foot .brand .logo{height:36px}
+.foot small{color:#9a9894;font-size:14px}
+.show h1 .h1logo{height:.82em;width:auto}
+/* video pruh Fireshow */
+.reel{--h:clamp(340px,62vh,680px);position:relative;height:var(--h);overflow:hidden;background:#000 url(img/fireshow/395.jpg) center/cover}
+.reel iframe{position:absolute;top:50%;left:50%;width:max(100%,calc(var(--h)*16/9));aspect-ratio:16/9;height:auto;transform:translate(-50%,-50%);border:0;pointer-events:none}
+.reel:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#090909 0,#09090999 35%,transparent 70%)}
+.reel-text{position:absolute;left:0;right:0;bottom:clamp(24px,5vh,56px);z-index:1;display:flex;flex-wrap:wrap;gap:18px 32px;align-items:center;justify-content:space-between}
+.reel-text .label{color:#faf8f3;font-weight:700;font-size:clamp(18px,1.6vw,24px);margin:0}
+@media (prefers-reduced-motion:reduce){.reel iframe{display:none}}
